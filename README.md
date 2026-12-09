@@ -12,17 +12,17 @@ The goal of this repository is to build a strong understanding of machine learni
 | :--: | ---------------------------------- | ------------------------ | :-----------: |
 |  01  | Linear Regression                  | Regression               |  ✅ Completed  |
 |  02  | Multiple Linear Regression         | Regression               |  ✅ Completed  |
-|  03  | Ridge Regression                   | Regularization           | ⏳ Coming Soon |
-|  04  | Lasso Regression                   | Regularization           | ⏳ Coming Soon |
-|  05  | Elastic Net Regression             | Regularization           | ⏳ Coming Soon |
+|  03  | Ridge Regression                   | Regularization           | ✅ Completed |
+|  04  | Lasso Regression                   | Regularization           | ✅ Completed |
+|  05  | Elastic Net Regression             | Regularization           | ✅ Completed |
 |  06  | Logistic Regression                | Classification           |  ✅ Completed  |
 |  07  | Naive Bayes                        | Classification           |  ✅ Completed  |
 |  08  | K-Nearest Neighbors (KNN)          | Classification           |  ✅ Completed  |
-|  09  | Decision Tree                      | Classification           | ⏳ Coming Soon |
-|  10  | Random Forest                      | Ensemble                 | ⏳ Coming Soon |
-|  11  | Support Vector Machine (SVM)       | Classification           | ⏳ Coming Soon |
-|  12  | K-Means Clustering                 | Clustering               | ⏳ Coming Soon |
-|  13  | Principal Component Analysis (PCA) | Dimensionality Reduction | ⏳ Coming Soon |
+|  09  | Decision Tree                      | Classification           | ✅ Completed |
+|  10  | Random Forest                      | Ensemble                 | ✅ Completed |
+|  11  | Support Vector Machine (SVM)       | Classification           | ✅ Completed |
+|  12  | K-Means Clustering                 | Clustering               | ✅ Completed |
+|  13  | Principal Component Analysis (PCA) | Dimensionality Reduction | ✅ Completed |
 
 
 ---
